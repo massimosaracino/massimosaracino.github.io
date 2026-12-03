@@ -4,31 +4,37 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ecodream Design — Accessibility Study | Massimo Saracino</title>
-<meta name="description" content="Analisi dell'esperienza per persone con disabilità: creazione di personas, ipotesi di scenari d'uso e individuazione di opportunità di miglioramento.">
+<meta name="description" content="Analisi dell&#x27;esperienza per persone con disabilità: creazione di personas, ipotesi di scenari d&#x27;uso e individuazione di opportunità di miglioramento.">
 
 <meta property="og:title" content="Ecodream Design — Accessibility Study | Massimo Saracino">
-<meta property="og:description" content="Analisi dell'esperienza per persone con disabilità: creazione di personas, ipotesi di scenari d'uso e individuazione di opportunità di miglioramento.">
+<meta property="og:description" content="Analisi dell&#x27;esperienza per persone con disabilità: creazione di personas, ipotesi di scenari d&#x27;uso e individuazione di opportunità di miglioramento.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://massimosaracino.github.io/progetti/07-accessibilita-study-ecodream.html">
+<meta property="og:image" content="https://massimosaracino.github.io/Massimo%20Saracino.jpg">
 
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link href="../css/style.css" rel="stylesheet">
 </head>
 <body>
 
-  <nav class="navbar navbar-expand-md navbar-light shadow-sm">
+  <a class="skip-link" href="#contenuto">Vai al contenuto</a>
+
+  <nav class="navbar navbar-expand-md" aria-label="Navigazione principale">
     <div class="container">
-      <a class="navbar-brand" href="../index.html">Massimo Saracino</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Apri menu">
+      <a class="navbar-brand" href="../index.html"><span class="brand-dot" aria-hidden="true"></span>Massimo Saracino</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Apri menu">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="navMenu">
         <ul class="navbar-nav ms-auto text-center">
           <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
           <li class="nav-item"><a class="nav-link" href="../sudime.html">Su di me</a></li>
-          <li class="nav-item"><a class="nav-link active" href="../progetti.html">Progetti</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="../progetti.html">Progetti</a></li>
           <li class="nav-item"><a class="nav-link" href="../cv.html">CV</a></li>
           <li class="nav-item"><a class="nav-link" href="../contact.html">Contattami</a></li>
         </ul>
@@ -36,17 +42,18 @@
     </div>
   </nav>
 
-  <header class="case-hero text-center">
+  <header class="case-hero">
     <div class="container">
+      <a href="../progetti.html" class="case-back">&larr; Tutti i progetti</a><br>
       <span class="case-tag">Accessibilità</span>
       <h1>Ecodream Design — Accessibility Study</h1>
-      <p class="lead mb-0">Personas e scenari d'uso per un'esperienza più inclusiva.</p>
+      <p class="lead">Personas e scenari d'uso per un'esperienza più inclusiva.</p>
     </div>
   </header>
 
-  <main class="container my-5">
+  <main id="contenuto" class="container pb-5">
 
-    <img src="../assets/img/progetti/07-accessibilita-study-ecodream.jpg" class="case-cover" alt="Copertina del progetto Ecodream Design - Accessibility Study" loading="lazy">
+    <img src="../assets/img/progetti/07-accessibilita-study-ecodream.jpg" class="case-cover" alt="Copertina del progetto Ecodream Design - Accessibility Study">
 
     <section class="case-overview">
       <h2>Il progetto</h2>
@@ -63,15 +70,26 @@
       </div>
     </div>
 
-    <div class="project-links case-cta d-flex">
+    <div class="project-links case-cta">
       <a href="../assets/pdf/07-accessibilita-study-ecodream.pdf" target="_blank" rel="noopener">Scarica il PDF completo</a>
-      <a href="../progetti.html">&larr; Torna ai progetti</a>
     </div>
+
+    <nav class="case-nav" aria-label="Altri progetti">
+      <a href="06-discovery-2-ecodream.html"><small>Progetto precedente</small><span>&larr; Ecodream Design — Discovery 02</span></a>
+      <a href="08-accessibilita-audit-ecodream.html" class="is-next"><small>Progetto successivo</small><span>Ecodream Design — Accessibility Audit &rarr;</span></a>
+    </nav>
 
   </main>
 
   <footer class="site-footer">
-    <p class="mb-0">&copy; 2026 Massimo Saracino. Sito realizzato con HTML, CSS, Sass e Bootstrap.</p>
+    <div class="container footer-inner">
+      <p class="mb-0">&copy; 2026 Massimo Saracino. Realizzato con HTML, CSS, Sass e Bootstrap.</p>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/massimo-saracino-5a5845227" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/massimosaracino" target="_blank" rel="noopener">GitHub</a>
+        <a href="../contact.html">Contattami</a>
+      </div>
+    </div>
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>

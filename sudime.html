@@ -10,25 +10,31 @@
 <meta property="og:description" content="Il percorso di Massimo Saracino: da progettista tecnico CAD a UX/UI Designer in formazione.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://massimosaracino.github.io/sudime.html">
+<meta property="og:image" content="https://massimosaracino.github.io/Massimo%20Saracino.jpg">
 
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css" rel="stylesheet">
 <link href="css/style.css" rel="stylesheet">
 </head>
 <body>
 
-  <nav class="navbar navbar-expand-md navbar-light shadow-sm">
+  <a class="skip-link" href="#contenuto">Vai al contenuto</a>
+
+  <nav class="navbar navbar-expand-md" aria-label="Navigazione principale">
     <div class="container">
-      <a class="navbar-brand" href="index.html">Massimo Saracino</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Apri menu">
+      <a class="navbar-brand" href="index.html"><span class="brand-dot" aria-hidden="true"></span>Massimo Saracino</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Apri menu">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="navMenu">
         <ul class="navbar-nav ms-auto text-center">
           <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-          <li class="nav-item"><a class="nav-link active" href="sudime.html">Su di me</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="sudime.html">Su di me</a></li>
           <li class="nav-item"><a class="nav-link" href="progetti.html">Progetti</a></li>
           <li class="nav-item"><a class="nav-link" href="cv.html">CV</a></li>
           <li class="nav-item"><a class="nav-link" href="contact.html">Contattami</a></li>
@@ -37,80 +43,81 @@
     </div>
   </nav>
 
-  <header class="hero text-center">
+  <header class="page-head">
     <div class="container">
-      <h1>Su di me</h1>
-      <p class="lead">Il percorso che mi ha portato fin qui</p>
+      <span class="eyebrow">Su di me</span>
+      <h1>Il percorso che mi ha portato fin qui</h1>
+      <p class="lead">Da progettista tecnico a UX/UI Designer: stesso metodo, nuovi strumenti.</p>
     </div>
   </header>
 
-  <main class="about-story">
-
-    <div class="about-row">
-      <div class="about-row-text">
-        <h2>Chi sono?</h2>
-        <p>Sono Massimo, un aspirante <strong>UX/UI Designer</strong> con alle spalle anni di esperienza come progettista tecnico nei settori automotive, oil &amp; gas e manifatturiero. Mi piace mettermi in gioco e affrontare nuove sfide per crescere in questo nuovo percorso.</p>
+  <main id="contenuto">
+    <section class="section">
+      <div class="container">
+        <div class="profile-split">
+          <img src="Massimo%20Saracino.jpg" alt="Foto di Massimo Saracino" class="profile-photo">
+          <div class="profile-text">
+            <h2>Ciao, sono Massimo</h2>
+            <p>Dopo anni nella progettazione tecnica ho scelto di mettere il mio approccio analitico al servizio delle persone che usano i prodotti digitali. Ogni progetto parte da un problema reale, passa dalla ricerca e dai test, e arriva a un'interfaccia chiara.</p>
+            <div class="cv-actions">
+              <a href="progetti.html" class="btn btn-cta btn-dark">Guarda i miei progetti</a>
+              <a href="cv.html" class="btn btn-cta btn-outline-dark">Vedi il CV</a>
+            </div>
+          </div>
+        </div>
       </div>
-      <div class="about-row-media">
-        <img src="Massimo%20Saracino.jpg" alt="Foto di Massimo Saracino">
-      </div>
-    </div>
+    </section>
 
-    <div class="about-row reverse">
-      <div class="about-row-text">
-        <h2>Il mio percorso di studi</h2>
-        <p>Sto completando il Corso di UX/UI Design di start2impact, approfondendo UX research, accessibilità, wireframing, UI design e prototipazione su Figma, oltre alle basi dello sviluppo front-end con HTML, CSS, Sass, Bootstrap e Git/GitHub. Un percorso che unisce le competenze tecniche già acquisite a nuovi strumenti di progettazione.</p>
+    <section class="section pt-0">
+      <div class="container info-grid">
+        <article class="info-card">
+          <div class="info-icon"><i class="ti ti-user" aria-hidden="true"></i></div>
+          <h2>Chi sono</h2>
+          <p>Sono Massimo, un aspirante <strong>UX/UI Designer</strong> con alle spalle anni di esperienza come progettista tecnico nei settori automotive, oil &amp; gas e manifatturiero. Mi piace mettermi in gioco e affrontare nuove sfide per crescere in questo nuovo percorso.</p>
+        </article>
+        <article class="info-card">
+          <div class="info-icon"><i class="ti ti-books" aria-hidden="true"></i></div>
+          <h2>Il mio percorso di studi</h2>
+          <p>Sto completando il Corso di UX/UI Design di start2impact: UX research, accessibilità, wireframing, UI design, prototipazione su Figma, user test e agenti AI, oltre alle basi dello sviluppo front-end con HTML, CSS, Sass, Bootstrap e Git/GitHub.</p>
+        </article>
+        <article class="info-card">
+          <div class="info-icon"><i class="ti ti-brain" aria-hidden="true"></i></div>
+          <h2>Che tipo di persona sono</h2>
+          <p>Analitica, precisa e orientata al problem solving: anni di progettazione tecnica mi hanno insegnato a non lasciare nulla al caso. Sono curioso e metodico, mi piace capire a fondo un problema prima di cercare la soluzione.</p>
+        </article>
+        <article class="info-card">
+          <div class="info-icon"><i class="ti ti-bulb" aria-hidden="true"></i></div>
+          <h2>Cosa mi ispira nel design</h2>
+          <p>Il design che risolve problemi reali senza fronzoli inutili: la stessa filosofia che ho applicato per anni nella progettazione tecnica. Cerco chiarezza, funzionalità ed equilibrio, che si tratti di un componente meccanico o di un'interfaccia.</p>
+        </article>
+        <article class="info-card">
+          <div class="info-icon"><i class="ti ti-language" aria-hidden="true"></i></div>
+          <h2>Lingue</h2>
+          <p>Italiano madrelingua, inglese fluente: grazie alle esperienze di viaggio l'ho sempre parlato con disinvoltura anche con madrelingua.</p>
+        </article>
+        <article class="info-card">
+          <div class="info-icon"><i class="ti ti-tools" aria-hidden="true"></i></div>
+          <h2>Le mie skill</h2>
+          <p>Progettazione tecnica CAD 2D/3D, gestione delle commesse e coordinamento con la produzione. Nel percorso UX/UI: UX research, wireframing, prototipazione su Figma, user test, UI design e basi di front-end con HTML, CSS, Sass e Bootstrap.</p>
+        </article>
+        <article class="info-card">
+          <div class="info-icon"><i class="ti ti-target" aria-hidden="true"></i></div>
+          <h2>Che posizione cerco</h2>
+          <p>Sto costruendo le mie prime esperienze nel mondo dello UX/UI Design e cerco le prime opportunità per crescere, mettendo a frutto le nuove competenze e l'esperienza tecnica costruita in anni di lavoro.</p>
+        </article>
       </div>
-      <div class="about-row-icon"><i class="ti ti-books" aria-hidden="true"></i></div>
-    </div>
-
-    <div class="about-row">
-      <div class="about-row-text">
-        <h2>Che tipo di persona sono</h2>
-        <p>Sono una persona analitica, precisa e orientata al problem solving: anni di progettazione tecnica mi hanno insegnato a non lasciare nulla al caso. Sono curioso e metodico, mi piace capire a fondo un problema prima di cercare la soluzione, osservando i dettagli che altri potrebbero trascurare.</p>
-      </div>
-      <div class="about-row-icon"><i class="ti ti-brain" aria-hidden="true"></i></div>
-    </div>
-
-    <div class="about-row reverse">
-      <div class="about-row-text">
-        <h2>Cosa mi ispira nel design</h2>
-        <p>Mi affascina il design che risolve problemi reali senza fronzoli inutili: la stessa filosofia che ho applicato per anni nella progettazione tecnica. Cerco chiarezza, funzionalità ed equilibrio in ogni progetto, che si tratti di un componente meccanico o di un'interfaccia digitale.</p>
-      </div>
-      <div class="about-row-icon"><i class="ti ti-bulb" aria-hidden="true"></i></div>
-    </div>
-
-    <div class="about-row">
-      <div class="about-row-text">
-        <h2>Lingue</h2>
-        <p>Italiano madrelingua, inglese fluente: grazie alle esperienze di viaggio l'ho sempre parlato con disinvoltura anche con madrelingua.</p>
-      </div>
-      <div class="about-row-icon"><i class="ti ti-language" aria-hidden="true"></i></div>
-    </div>
-
-    <div class="about-row reverse">
-      <div class="about-row-text">
-        <h2>Le mie skill</h2>
-        <p>Progettazione tecnica CAD 2D/3D, gestione delle commesse e coordinamento con la produzione. Nel percorso UX/UI: UX research, wireframing, prototipazione su Figma, UI design e le basi dello sviluppo front-end con HTML, CSS, Sass e Bootstrap.</p>
-      </div>
-      <div class="about-row-icon"><i class="ti ti-tools" aria-hidden="true"></i></div>
-    </div>
-
-    <div class="about-row">
-      <div class="about-row-text">
-        <h2>Che posizione cerco</h2>
-        <p>Sto costruendo le mie prime esperienze nel mondo dello UX/UI Design e sono alla ricerca delle prime opportunità per crescere, mettendo a frutto sia le nuove competenze che l'esperienza tecnica costruita in anni di lavoro.</p>
-      </div>
-      <div class="about-row-icon"><i class="ti ti-target" aria-hidden="true"></i></div>
-    </div>
-
-    <section class="text-center py-5">
-      <a href="progetti.html" class="btn btn-cta btn-primary">Guarda i miei progetti</a>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p class="mb-0">&copy; 2026 Massimo Saracino. Sito realizzato con HTML, CSS, Sass e Bootstrap.</p>
+    <div class="container footer-inner">
+      <p class="mb-0">&copy; 2026 Massimo Saracino. Realizzato con HTML, CSS, Sass e Bootstrap.</p>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/massimo-saracino-5a5845227" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/massimosaracino" target="_blank" rel="noopener">GitHub</a>
+        <a href="contact.html">Contattami</a>
+      </div>
+    </div>
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>

@@ -4,24 +4,31 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Contattami | Massimo Saracino</title>
-<meta name="description" content="Contatta Massimo Saracino tramite il form del sito.">
+<meta name="description" content="Contatta Massimo Saracino tramite il form del sito o sui social.">
 
 <meta property="og:title" content="Contattami | Massimo Saracino">
-<meta property="og:description" content="Contatta Massimo Saracino tramite il form del sito.">
+<meta property="og:description" content="Contatta Massimo Saracino tramite il form del sito o sui social.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://massimosaracino.github.io/contact.html">
+<meta property="og:image" content="https://massimosaracino.github.io/Massimo%20Saracino.jpg">
 
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css" rel="stylesheet">
 <link href="css/style.css" rel="stylesheet">
 </head>
 <body>
 
-  <nav class="navbar navbar-expand-md navbar-light shadow-sm">
+  <a class="skip-link" href="#contenuto">Vai al contenuto</a>
+
+  <nav class="navbar navbar-expand-md" aria-label="Navigazione principale">
     <div class="container">
-      <a class="navbar-brand" href="index.html">Massimo Saracino</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Apri menu">
+      <a class="navbar-brand" href="index.html"><span class="brand-dot" aria-hidden="true"></span>Massimo Saracino</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Apri menu">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="navMenu">
@@ -30,55 +37,69 @@
           <li class="nav-item"><a class="nav-link" href="sudime.html">Su di me</a></li>
           <li class="nav-item"><a class="nav-link" href="progetti.html">Progetti</a></li>
           <li class="nav-item"><a class="nav-link" href="cv.html">CV</a></li>
-          <li class="nav-item"><a class="nav-link active" href="contact.html">Contattami</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contattami</a></li>
         </ul>
       </div>
     </div>
   </nav>
 
-  <header class="hero text-center">
+  <header class="page-head">
     <div class="container">
-      <h1>Contattami</h1>
+      <span class="eyebrow">Contatti</span>
+      <h1>Scriviamoci</h1>
       <p class="lead">Hai un progetto in mente o vuoi semplicemente scambiare due chiacchiere? Scrivimi.</p>
     </div>
   </header>
 
-  <main class="container my-5">
-    <!--
-      Nota per uso futuro: per inviare davvero questi dati via email senza un backend,
-      si può integrare EmailJS (https://www.emailjs.com/).
-      Basta aggiungere lo script EmailJS, il proprio Service ID / Template ID / Public Key,
-      e nel tag <form> gestire l'evento "submit" con emailjs.sendForm(...).
-      Di default il form qui sotto non invia dati, per evitare dipendenze esterne.
-    -->
-    <form class="contact-form" onsubmit="return false;">
+  <main id="contenuto" class="section">
+    <div class="container contact-layout">
+      <!--
+        Nota per uso futuro: per inviare davvero questi dati via email senza un backend,
+        si può integrare EmailJS (https://www.emailjs.com/).
+        Basta aggiungere lo script EmailJS, il proprio Service ID / Template ID / Public Key,
+        e nel tag <form> gestire l'evento "submit" con emailjs.sendForm(...).
+        Di default il form qui sotto non invia dati, per evitare dipendenze esterne.
+      -->
+      <form class="contact-form" onsubmit="return false;">
+        <div class="mb-3">
+          <label for="name" class="form-label">Nome</label>
+          <input type="text" class="form-control" id="name" name="name" autocomplete="name" required>
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label">Email</label>
+          <input type="email" class="form-control" id="email" name="email" autocomplete="email" required>
+        </div>
+        <div class="mb-3">
+          <label for="subject" class="form-label">Oggetto</label>
+          <input type="text" class="form-control" id="subject" name="subject">
+        </div>
+        <div class="mb-3">
+          <label for="message" class="form-label">Messaggio</label>
+          <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-cta btn-dark">Invia messaggio</button>
+      </form>
 
-      <div class="mb-3">
-        <label for="name" class="form-label">Nome</label>
-        <input type="text" class="form-control" id="name" name="name" required>
-      </div>
-
-      <div class="mb-3">
-        <label for="email" class="form-label">Email</label>
-        <input type="email" class="form-control" id="email" name="email" required>
-      </div>
-
-      <div class="mb-3">
-        <label for="subject" class="form-label">Oggetto</label>
-        <input type="text" class="form-control" id="subject" name="subject">
-      </div>
-
-      <div class="mb-3">
-        <label for="message" class="form-label">Messaggio</label>
-        <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
-      </div>
-
-      <button type="submit" class="btn btn-cta btn-primary">Invia messaggio</button>
-    </form>
+      <aside class="contact-aside">
+        <h2>Preferisci i social?</h2>
+        <p>Mi trovi su LinkedIn e GitHub: scrivimi un messaggio o dai un'occhiata al codice dei miei progetti.</p>
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/massimo-saracino-5a5845227" target="_blank" rel="noopener"><i class="ti ti-brand-linkedin" aria-hidden="true"></i>LinkedIn</a>
+          <a href="https://github.com/massimosaracino" target="_blank" rel="noopener"><i class="ti ti-brand-github" aria-hidden="true"></i>GitHub</a>
+        </div>
+      </aside>
+    </div>
   </main>
 
   <footer class="site-footer">
-    <p class="mb-0">&copy; 2026 Massimo Saracino. Sito realizzato con HTML, CSS, Sass e Bootstrap.</p>
+    <div class="container footer-inner">
+      <p class="mb-0">&copy; 2026 Massimo Saracino. Realizzato con HTML, CSS, Sass e Bootstrap.</p>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/massimo-saracino-5a5845227" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/massimosaracino" target="_blank" rel="noopener">GitHub</a>
+        <a href="contact.html">Contattami</a>
+      </div>
+    </div>
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>

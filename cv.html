@@ -10,19 +10,25 @@
 <meta property="og:description" content="Curriculum di Massimo Saracino: formazione in UX/UI Design, esperienza tecnica e competenze.">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://massimosaracino.github.io/cv.html">
+<meta property="og:image" content="https://massimosaracino.github.io/Massimo%20Saracino.jpg">
 
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css" rel="stylesheet">
 <link href="css/style.css" rel="stylesheet">
 </head>
 <body>
 
-  <nav class="navbar navbar-expand-md navbar-light shadow-sm">
+  <a class="skip-link" href="#contenuto">Vai al contenuto</a>
+
+  <nav class="navbar navbar-expand-md" aria-label="Navigazione principale">
     <div class="container">
-      <a class="navbar-brand" href="index.html">Massimo Saracino</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Apri menu">
+      <a class="navbar-brand" href="index.html"><span class="brand-dot" aria-hidden="true"></span>Massimo Saracino</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Apri menu">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="navMenu">
@@ -30,80 +36,83 @@
           <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
           <li class="nav-item"><a class="nav-link" href="sudime.html">Su di me</a></li>
           <li class="nav-item"><a class="nav-link" href="progetti.html">Progetti</a></li>
-          <li class="nav-item"><a class="nav-link active" href="cv.html">CV</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="cv.html">CV</a></li>
           <li class="nav-item"><a class="nav-link" href="contact.html">Contattami</a></li>
         </ul>
       </div>
     </div>
   </nav>
 
-  <header class="cv-hero text-center">
+  <header class="page-head">
     <div class="container">
-      <img src="Massimo%20Saracino.jpg" alt="Foto di Massimo Saracino" class="cv-hero-photo">
-      <h1>Massimo Saracino —<br>UX/UI Designer in formazione</h1>
-      <a href="assets/cv/Massimo-Saracino-CV.pdf" class="btn btn-cta btn-primary" download>Scarica il mio CV</a>
+      <span class="eyebrow">Curriculum</span>
+      <h1>Massimo Saracino — UX/UI Designer in formazione</h1>
+      <p class="lead">Formazione, esperienza e competenze in un colpo d'occhio.</p>
     </div>
   </header>
 
-  <main class="about-story">
-
-    <div class="about-row">
-      <div class="about-row-text">
-        <h2>Profilo</h2>
-        <p>Progettista tecnico con anni di esperienza nei settori automotive, oil &amp; gas e manifatturiero, oggi in formazione come UX/UI Designer. Un approccio analitico e orientato al problem solving, costruito sul campo, che sto applicando ora alla progettazione di esperienze digitali chiare e centrate sulle persone.</p>
+  <main id="contenuto">
+    <section class="section">
+      <div class="container">
+        <div class="profile-split">
+          <img src="Massimo%20Saracino.jpg" alt="Foto di Massimo Saracino" class="profile-photo">
+          <div class="profile-text">
+            <h2>Scarica il curriculum</h2>
+            <p>La versione completa del CV in PDF, aggiornata con i progetti del Corso di UX/UI Design.</p>
+            <div class="cv-actions">
+              <a href="assets/cv/Massimo-Saracino-CV.pdf" class="btn btn-cta btn-dark" download>Scarica il mio CV</a>
+              <a href="contact.html" class="btn btn-cta btn-outline-dark">Contattami</a>
+            </div>
+          </div>
+        </div>
       </div>
-      <div class="about-row-icon"><i class="ti ti-id-badge-2" aria-hidden="true"></i></div>
-    </div>
+    </section>
 
-    <div class="about-row reverse">
-      <div class="about-row-text">
-        <h2>Formazione</h2>
-        <p><strong>UX/UI Design — start2impact</strong> <em>(2026, in corso)</em>: UX discovery, accessibilità, wireframing e prototipazione su Figma, UI design, HTML e CSS, user testing e utilizzo dell'intelligenza artificiale nel processo di design. Nel modulo HTML e CSS: struttura semantica, box model, Flexbox e Grid, Sass, Bootstrap, SEO e Git/GitHub.</p>
+    <section class="section pt-0">
+      <div class="container info-grid">
+        <article class="info-card">
+          <div class="info-icon"><i class="ti ti-id-badge-2" aria-hidden="true"></i></div>
+          <h2>Profilo</h2>
+          <p>Progettista tecnico con anni di esperienza nei settori automotive, oil &amp; gas e manifatturiero, oggi in formazione come UX/UI Designer. Un approccio analitico e orientato al problem solving, costruito sul campo, che applico alla progettazione di esperienze digitali chiare e centrate sulle persone.</p>
+        </article>
+        <article class="info-card">
+          <div class="info-icon"><i class="ti ti-school" aria-hidden="true"></i></div>
+          <h2>Formazione</h2>
+          <p><strong>UX/UI Design — start2impact</strong> <em>(2026, in corso)</em>: UX discovery, accessibilità, wireframing e prototipazione su Figma, UI design, HTML e CSS, user testing e uso dell'intelligenza artificiale nel processo di design. Nel modulo HTML e CSS: struttura semantica, box model, Flexbox e Grid, Sass, Bootstrap, SEO e Git/GitHub.</p>
+        </article>
+        <article class="info-card">
+          <div class="info-icon"><i class="ti ti-briefcase" aria-hidden="true"></i></div>
+          <h2>Esperienza professionale</h2>
+          <p><strong>Progettista tecnico CAD</strong> — progettazione tecnica 2D/3D nei settori automotive, oil &amp; gas e manifatturiero, con gestione tecnica delle commesse e coordinamento diretto con la produzione.</p>
+        </article>
+        <article class="info-card">
+          <div class="info-icon"><i class="ti ti-puzzle" aria-hidden="true"></i></div>
+          <h2>Skill principali</h2>
+          <p>Pensiero analitico e problem solving, precisione e attenzione ai dettagli, metodo e approccio strutturato, curiosità e capacità di osservazione, adattabilità a nuovi strumenti e contesti.</p>
+        </article>
+        <article class="info-card">
+          <div class="info-icon"><i class="ti ti-code" aria-hidden="true"></i></div>
+          <h2>Skill tecniche</h2>
+          <p><strong>Design UX/UI:</strong> Figma, Illustrator. <strong>Front-end:</strong> HTML5, CSS3, Sass, Bootstrap <em>(base)</em>. <strong>Controllo versione:</strong> Git, GitHub <em>(base)</em>. <strong>Progettazione CAD:</strong> Siemens NX, SolidWorks, VISI.</p>
+        </article>
+        <article class="info-card">
+          <div class="info-icon"><i class="ti ti-language" aria-hidden="true"></i></div>
+          <h2>Lingue</h2>
+          <p><strong>Italiano</strong> — madrelingua. <strong>Inglese</strong> — fluente, parlato con disinvoltura anche con madrelingua grazie alle esperienze di viaggio.</p>
+        </article>
       </div>
-      <div class="about-row-icon"><i class="ti ti-school" aria-hidden="true"></i></div>
-    </div>
-
-    <div class="about-row">
-      <div class="about-row-text">
-        <h2>Esperienza professionale</h2>
-        <p><strong>Progettista tecnico CAD</strong> — progettazione tecnica 2D/3D nei settori automotive, oil &amp; gas e manifatturiero, con gestione tecnica delle commesse e coordinamento diretto con la produzione.</p>
-      </div>
-      <div class="about-row-icon"><i class="ti ti-briefcase" aria-hidden="true"></i></div>
-    </div>
-
-    <div class="about-row reverse">
-      <div class="about-row-text">
-        <h2>Skill principali</h2>
-        <p>Pensiero analitico e problem solving, precisione e attenzione ai dettagli, metodo e approccio strutturato, curiosità e capacità di osservazione, adattabilità a nuovi strumenti e contesti.</p>
-      </div>
-      <div class="about-row-icon"><i class="ti ti-puzzle" aria-hidden="true"></i></div>
-    </div>
-
-    <div class="about-row">
-      <div class="about-row-text">
-        <h2>Skill tecniche</h2>
-        <p><strong>Design UX/UI:</strong> Figma, Illustrator. <strong>Front-end:</strong> HTML5, CSS3, Sass, Bootstrap <em>(base)</em>. <strong>Controllo versione:</strong> Git, GitHub <em>(base)</em>. <strong>Progettazione CAD:</strong> Siemens NX, SolidWorks, VISI.</p>
-      </div>
-      <div class="about-row-icon"><i class="ti ti-code" aria-hidden="true"></i></div>
-    </div>
-
-    <div class="about-row reverse">
-      <div class="about-row-text">
-        <h2>Lingue</h2>
-        <p><strong>Italiano</strong> — madrelingua. <strong>Inglese</strong> — fluente, parlato con disinvoltura anche con madrelingua grazie alle esperienze di viaggio.</p>
-      </div>
-      <div class="about-row-icon"><i class="ti ti-language" aria-hidden="true"></i></div>
-    </div>
-
-    <section class="text-center py-5">
-      <p>Vuoi vedere i progetti realizzati durante il Corso?</p>
-      <a href="progetti.html" class="btn btn-cta btn-primary me-2">I miei progetti</a>
-      <a href="contact.html" class="btn btn-cta btn-outline-primary">Contattami</a>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p class="mb-0">&copy; 2026 Massimo Saracino. Sito realizzato con HTML, CSS, Sass e Bootstrap.</p>
+    <div class="container footer-inner">
+      <p class="mb-0">&copy; 2026 Massimo Saracino. Realizzato con HTML, CSS, Sass e Bootstrap.</p>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/massimo-saracino-5a5845227" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/massimosaracino" target="_blank" rel="noopener">GitHub</a>
+        <a href="contact.html">Contattami</a>
+      </div>
+    </div>
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
