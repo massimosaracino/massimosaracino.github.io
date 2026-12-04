@@ -688,6 +688,30 @@ a {
   }
 }
 
+.case-meta {
+  max-width: 740px;
+  margin: 0 auto 40px;
+  padding: 20px 24px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 16px;
+  border: 1px solid rgba(15, 61, 62, 0.18);
+  border-radius: $radius-sm;
+
+  dt {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: $color-primary;
+    font-weight: 600;
+  }
+
+  dd {
+    margin: 4px 0 0;
+    font-size: 1rem;
+  }
+}
+
 .case-detail {
   display: flex;
   align-items: center;
